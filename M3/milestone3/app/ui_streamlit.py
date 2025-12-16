@@ -346,7 +346,7 @@ def get_player_photo_url(player_name: str, team: str = None, position: str = Non
 # 3. Streamlit page config
 # ────────────────────────────────────────────────────────────
 from PIL import Image
-page_icon = Image.open('c:/Users/LOQ/OneDrive/Desktop/M3_working/M3/Logo.png')
+page_icon = Image.open('c:/Users/LOQ/OneDrive/Desktop/M3_working (3)/M3_working/M3/Logo.png')
 
 st.set_page_config(
     page_title="FPL Intelligence Hub",
@@ -916,7 +916,7 @@ def get_base64_image(image_path: str) -> str:
 # Hero section
 # ────────────────────────────────────────────────────────────
 def render_hero_section() -> None:
-    logo_base64 = get_base64_image('c:/Users/LOQ/OneDrive/Desktop/M3_working/M3/Logo.png')
+    logo_base64 = get_base64_image('c:/Users/LOQ/OneDrive/Desktop/M3_working (3)/M3_working/M3/Logo.png')
     st.markdown(
         f"""
         <div class='fpl-header'>
@@ -1913,7 +1913,7 @@ def render_fpl_quiz_tab(client: Neo4jClient):
 render_hero_section()
 
 # Add Premier League logo to sidebar with styling
-logo_base64_sidebar = get_base64_image('c:/Users/LOQ/OneDrive/Desktop/M3_working/M3/Logo.png')
+logo_base64_sidebar = get_base64_image('c:/Users/LOQ/OneDrive/Desktop/M3_working (3)/M3_working/M3/Logo.png')
 st.sidebar.markdown(
     f"""
     <div style='text-align: center; padding: 20px 10px;'>
