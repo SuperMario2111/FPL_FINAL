@@ -1,0 +1,162 @@
+{
+  "results": [
+    {
+      "model": "meta-llama/Llama-3.2-1B-Instruct",
+      "query": "Best midfielders in 2022 by total points",
+      "success": true,
+      "response_time": 3.55842290003784,
+      "tokens": 105,
+      "answer": "Based on the baseline and embedding data, the top 3 midfielders in 2022 by total points are:\n\n1. Mohamed Salah (239 total points) - A consistent top performer, with a strong performance in the 2022-23 season.\n2. Kevin De Bruyne (183 total points) - A dominant force in midfield, known for his exceptional passing range and goal-scoring ability.\n3. Bruno Borges Fernandes (176 total points) - A talented midfielder with a strong work rate and ability to create scoring opportunities for his teammates.\n\nThese three players have consistently performed well in the 2022-23 season, making them strong contenders for the top midfield spots in FPL.",
+      "error": null
+    },
+    {
+      "model": "meta-llama/Llama-3.2-1B-Instruct",
+      "query": "Best forwards in 2022/23 by total goals",
+      "success": true,
+      "response_time": 1.1033894999418408,
+      "tokens": 62,
+      "answer": "Based on the baseline and embedding data, the top 3 forwards in 2022/23 by total goals are:\n\n1. Erling Haaland (Manchester City) - 36 goals\n2. Harry Kane (Tottenham Hotspur) - 30 goals\n3. Ivan Toney (Brentford) - 20 goals\n\nThese three players have consistently scored the most goals in the 2022/23 season so far, making them the top forwards in FPL.",
+      "error": null
+    },
+    {
+      "model": "meta-llama/Llama-3.2-1B-Instruct",
+      "query": "Best captain for gameweek 10 in 2022/23",
+      "success": true,
+      "response_time": 1.5656626999843866,
+      "tokens": 128,
+      "answer": "Based on the provided baseline and embedding results, here are my top 3 captaincy picks for gameweek 10 in 2022/23:\n\n1. **Bukayo Saka**: With 2 goals and 0 assists, Saka has the highest total points among the top 3 options. His goal-scoring ability and high total points make him a strong candidate for captaincy.\n\n2. **Gabriel Martinelli**: Martinelli has 1 goal and 1 assist, and his high total points make him a viable option for captaincy. His goal-scoring potential is also relatively high, making him a good choice.\n\n3. **Bruno Guimarães Rodriguez Moura**: Moura has 2 goals and 0 assists, and his high total points make him a strong candidate for captaincy. His goal-scoring ability is also relatively high, making him a good option.\n\nRecommended captain: **Bukayo Saka**",
+      "error": null
+    },
+    {
+      "model": "meta-llama/Llama-3.2-1B-Instruct",
+      "query": "Build me the best squad with 100m budget for 2022-23",
+      "success": true,
+      "response_time": 1.702744699898176,
+      "tokens": 70,
+      "answer": "Based on the baseline data and embedding candidates, here's the best squad with a 100m budget for 2022-23:\n\n1. Kepa Arrizabalaga (GK) - £4.6\n2. Eric Dier (MID) - £5.1\n3. Darwin Núñez Ribeiro (FWD) - £8.8\n4. Jack Harrison (MID) - £5.8\n5. Bobby De Cordova-Reid (MID) - £5.5\n\nThese players offer a good balance of defensive solidity, midfield creativity, and attacking firepower, while also considering the budget constraint.",
+      "error": null
+    },
+    {
+      "model": "meta-llama/Llama-3.2-1B-Instruct",
+      "query": "Chelsea attacking fullback with most assists in 2021/22",
+      "success": true,
+      "response_time": 1.122015899978578,
+      "tokens": 23,
+      "answer": "Based on the baseline and embedding data, the Chelsea attacking fullback with the most assists in 2021/22 is Jarrod Bowen with 17 assists.",
+      "error": null
+    },
+    {
+      "model": "meta-llama/Llama-3.2-3B-Instruct",
+      "query": "Best midfielders in 2022 by total points",
+      "success": true,
+      "response_time": 5.190482100006193,
+      "tokens": 138,
+      "answer": "Based on the 2022-23 FPL season, the top midfielders by total points are:\n\n1. Kevin De Bruyne (Manchester City) - With a total of 183 points, De Bruyne consistently delivered strong performances throughout the season.\n2. Bruno Borges Fernandes (Manchester United) - Fernandes' 176 points demonstrate his reliability as a midfielder, scoring and assisting goals regularly.\n3. Mohamed Salah (Liverpool) - Although he scored fewer points than the top two, Salah's 239 points are still impressive, considering his goal-scoring prowess.\n4. Bukayo Saka (Arsenal) - Saka's 202 points show his growth as a midfielder, providing both goals and assists.\n5. Martin Ødegaard (Arsenal) - Ødegaard's 212 points highlight his ability to contribute to his team's success, scoring and assisting goals.\n\nThese midfielders have consistently delivered strong performances throughout the 2022-23 season, making them top choices for FPL teams.",
+      "error": null
+    },
+    {
+      "model": "meta-llama/Llama-3.2-3B-Instruct",
+      "query": "Best forwards in 2022/23 by total goals",
+      "success": true,
+      "response_time": 2.5592892999993637,
+      "tokens": 56,
+      "answer": "Based on the 2022-23 FPL season, the top forwards by total goals are:\n\n1. Erling Haaland (Manchester City) - 36 goals\n2. Harry Kane (Tottenham Hotspur) - 30 goals\n3. Gabriel Fernando de Jesus (Manchester United) - 11 goals\n\nThese players have demonstrated exceptional goal-scoring abilities throughout the season, making them top choices for FPL teams.",
+      "error": null
+    },
+    {
+      "model": "meta-llama/Llama-3.2-3B-Instruct",
+      "query": "Best captain for gameweek 10 in 2022/23",
+      "success": true,
+      "response_time": 4.692069599987008,
+      "tokens": 137,
+      "answer": "Based on the provided data, my top 3 captaincy picks for gameweek 10 in 2022/23 are:\n\n1. Bukayo Saka - With 2 goals in the previous 9 gameweeks, Saka's goal-scoring form makes him a strong captaincy pick. His fixtures for gameweek 10 are relatively easy, with Arsenal facing a mid-table team.\n\n2. Bruno Guimarães Rodriguez Moura - As a midfielder with 2 goals in the previous 9 gameweeks, Guimarães is a reliable option for captaincy. He faces a relatively tough fixture against Liverpool, but his points potential remains high.\n\n3. Mason Mount - With 2 assists in the previous 9 gameweeks, Mount is a good option for captaincy. His fixtures for gameweek 10 are relatively easy, with Chelsea facing a mid-table team.\n\nBased on these factors, I recommend Bukayo Saka as the best captain for gameweek 10.",
+      "error": null
+    },
+    {
+      "model": "meta-llama/Llama-3.2-3B-Instruct",
+      "query": "Build me the best squad with 100m budget for 2022-23",
+      "success": true,
+      "response_time": 4.276813999982551,
+      "tokens": 79,
+      "answer": "Based on the baseline and embedding data, here's a suggested 100m budget squad for 2022-23 FPL:\n\n1. Goalkeeper: Lukasz Fabianski (£5.0)\n2. Defender: Nathan Aké (£5.0)\n3. Defender: Joël Veltman (£4.6)\n4. Midfielder: Marcus Tavernier (£4.8)\n5. Midfielder: John McGinn (£5.2)\n6. Midfielder: Daniel Castelo Podence (£5.3)\n7. Forward: Dominic Solanke (£5.7)\n8. Forward: Darwin Núñez Ribeiro (£8.8)\n\nThis squad balances a strong defensive core with attacking firepower, while also considering the value ratio and price of each player.",
+      "error": null
+    },
+    {
+      "model": "meta-llama/Llama-3.2-3B-Instruct",
+      "query": "Chelsea attacking fullback with most assists in 2021/22",
+      "success": true,
+      "response_time": 1.508014400023967,
+      "tokens": 20,
+      "answer": "The Chelsea attacking fullback with the most assists in 2021/22 is João Pedro Cavaco Cancelo, with a stat_value of 11.",
+      "error": null
+    },
+    {
+      "model": "HuggingFaceH4/zephyr-7b-beta",
+      "query": "Best midfielders in 2022 by total points",
+      "success": true,
+      "response_time": 6.694923699949868,
+      "tokens": 102,
+      "answer": "ANSWER: Based on both the baseline and embedding data, the best midfielders in FPL this season so far are Mohamed Salah, Martin Ødegaard, and Marcus Rashford, with Salah leading the pack with 239 points, followed closely by Ødegaard and Rashford with 212 and 205 points, respectively. Bukayo Saka and Gabriel Martinelli Silva are also strong contenders with 202 and 198 points, respectively. Bruno Fernandes and Pascal Groß also make the top 5 with 176 and 159 points each. However, it's worth keeping an eye on Eberechi Eze and Miguel Almirón Rejala, who have shown promising performances with 159 points each as well.",
+      "error": null
+    },
+    {
+      "model": "HuggingFaceH4/zephyr-7b-beta",
+      "query": "Best forwards in 2022/23 by total goals",
+      "success": true,
+      "response_time": 5.2320628999732435,
+      "tokens": 86,
+      "answer": "ANSWER: The clear top 3 forwards in terms of total goals this season are Erling Haaland, Harry Kane, and Ivan Toney, with Haaland leading the pack with 36 goals and 272 points. Kane follows with 30 goals and 263 points, and Toney in third with 20 goals and 182 points. Other strong options include Watkins, Mitrović, and de Jesus, but Haaland and Kane are the most consistent and reliable choices for your FPL team. Isak and Awoniyi are also worth considering for their high goal counts.",
+      "error": null
+    },
+    {
+      "model": "HuggingFaceH4/zephyr-7b-beta",
+      "query": "Best captain for gameweek 10 in 2022/23",
+      "success": true,
+      "response_time": 8.802892899955623,
+      "tokens": 139,
+      "answer": "ANSWER:\nThe top three captaincy picks for Gameweek 10 are:\n\n1. Son Heung-min (TOT) - With 6 goals and 2 assists, Son is currently the second-highest scoring forward in FPL with 81 points. He's also taken 13 penalty kicks this season, making him a reliable source of points. Tottenham's fixture against Leeds, who've conceded 12 goals in their last 4 games, makes him an excellent choice.\n\n2. Mohamed Salah (LIV) - Salah has 6 goals and 3 assists, and Liverpool's game against Bournemouth, who've conceded 13 goals in their last 4 games, makes him a strong contender.\n\n3. Kevin De Bruyne (MCI) - De Bruyne has 5 goals and 4 assists, and Manchester City's game against Southampton, who've conceded 11 goals in their last 4 games, makes him a great option.\n\nRecommended captain: Son Heung-min (TOT) is the top",
+      "error": null
+    },
+    {
+      "model": "HuggingFaceH4/zephyr-7b-beta",
+      "query": "Build me the best squad with 100m budget for 2022-23",
+      "success": true,
+      "response_time": 9.28695300000254,
+      "tokens": 107,
+      "answer": "Answer:\n\nBased on the baseline and embedding data, I recommend the following 10 players for your FPL squad with a budget of 100m:\n\n- GK: Lukasz Fabianski (West Ham United)\n- DEF: Rúben Dias (Wolverhampton Wanderers)\n- DEF: Max Kilman (Wolverhampton Wanderers)\n- DEF: Fabian Schär (Bournemouth)\n- DEF: Joe Worrall (Nottingham Forest)\n- MID: Gabriel Martinelli (Arsenal)\n- MID: Dwight McNeil (Norwich City)\n- MID: Carlos Casimiro (Real Madrid)\n- MID: Crysencio Summerville (Fulham)\n- FWD: Kelechi Iheanacho (Crystal Palace)\n- FWD: Odsonne Édouard (Crystal Palace)\n- FWD: Michail Antonio (West Ham United)\n- SUB: Aaron Cresswell (West Ham United)\n- SUB: João Moutinho (Wolverhampton Wander",
+      "error": null
+    },
+    {
+      "model": "HuggingFaceH4/zephyr-7b-beta",
+      "query": "Chelsea attacking fullback with most assists in 2021/22",
+      "success": true,
+      "response_time": 9.715595999965444,
+      "tokens": 110,
+      "answer": "ANSWER:\nChelsea's Marcos Alonso is the top-ranking attacking fullback in FPL this season with 12 assists, just edging out Reece James (11) and Ben Chilwell (8) among defenders. Alonso's 12 assists are tied for 4th among all players, behind only Bowen, Salah, and Alexander-Arnold. His 113 total points are also top-10 among defenders. With Chelsea's strong schedule ahead, he's a great option for your FPL team.\n\nEmbedding results:\n- Alonso: [0.48, 0.47, 0.54]\n- James: [0.47, 0.45, 0.52]\n- Chilwell: [0.46, 0.44, 0.51]\n\nNote: Embedding values are from a combination of attacking and defensive attributes.\n\nAlternative answer: Chelsea's Marcos Alonso is the top-ranking attacking fullback in FPL this season with",
+      "error": null
+    }
+  ],
+  "metrics": {
+    "meta-llama/Llama-3.2-1B-Instruct": {
+      "success_rate": 100.0,
+      "avg_response_time": 1.8104471399681643,
+      "min_response_time": 1.1033894999418408,
+      "max_response_time": 3.55842290003784,
+      "avg_tokens": 77.6
+    },
+    "meta-llama/Llama-3.2-3B-Instruct": {
+      "success_rate": 100.0,
+      "avg_response_time": 3.6453338799998165,
+      "min_response_time": 1.508014400023967,
+      "max_response_time": 5.190482100006193,
+      "avg_tokens": 86.0
+    },
+    "HuggingFaceH4/zephyr-7b-beta": {
+      "success_rate": 100.0,
+      "avg_response_time": 7.946485699969344,
+      "min_response_time": 5.2320628999732435,
+      "max_response_time": 9.715595999965444,
+      "avg_tokens": 108.8
+    }
+  }
+}

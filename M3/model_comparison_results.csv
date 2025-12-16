@@ -1,0 +1,72 @@
+question,model,answer,baseline_rows,embedding_candidates
+Best midfielders in 2022 by total points,google/gemma-2-2b-it,"Based on the provided context, the top midfielders in 2022 by total points are:
+
+1. **Mohamed Salah** (Liverpool) - 530 points
+2. **Martin Ødegaard** (Arsenal) - 424 points
+3. **Marcus Rashford** (Man Utd) - 410 points
+4. **Bukayo Saka** (Arsenal) - 404 points
+5. **Kevin De Bruyne** (Man City) - 392 points 
+
+
+Let me know if you have any other questions!",10,10
+How many goals did Haaland score in 2022/23?,google/gemma-2-2b-it,Erling Haaland scored 36 goals in the 2022/23 season.,1,10
+Liverpool fixtures in 2022-23,google/gemma-2-2b-it,"Here are Liverpool's fixtures in the 2022-23 season:
+
+* Gameweek 1: Away vs Fulham
+* Gameweek 2: Home vs Crystal Palace
+* Gameweek 3: Away vs Manchester United
+* Gameweek 4: Home vs Bournemouth
+* Gameweek 5: Away vs Newcastle
+* Gameweek 6: Home vs Everton
+* Gameweek 9: Away vs Brighton
+* Gameweek 10: Home vs Arsenal
+* Gameweek 11: Away vs Man City
+* Gameweek 12: Home vs West Ham
+* Gameweek 13: Away vs Nottingham Forest
+* Gameweek 14: Home vs Leeds
+* Gameweek 15: Away vs Tottenham
+* Gameweek 16: Home vs Southampton
+* Gameweek 17: Away vs Aston Villa
+* Gameweek 18: Home vs Leicester
+* Gameweek 19: Away vs Brentford
+* Gameweek 20: Home vs Brighton
+* Gameweek 21: Away vs Chelsea
+* Gameweek 22: Home vs Wolves",20,10
+Strong Arsenal midfielder who scores and assists,google/gemma-2-2b-it,Martin Ødegaard and Bukayo Saka are strong options for an Arsenal midfielder. They both score and assist regularly.,20,10
+Chelsea attacking fullback for assists,google/gemma-2-2b-it,Reece James is a good option for assists. He has 18 assists in the 2021-22 season.,20,10
+Goalkeeper with most saves in 2021-22,google/gemma-2-2b-it,Illan Meslier has the most saves in 2021-22 with 143 saves.,10,10
+Differential Man City attacker for goals,google/gemma-2-2b-it,Erling Haaland is a strong differential option for goals. He has consistently scored high numbers of goals for Manchester City.,0,7
+Which players played for Arsenal as midfielders?,google/gemma-2-2b-it,"Here are the Arsenal midfielders based on the provided context:
+
+* Martin Ødegaard
+* Bukayo Saka
+* Gabriel Martinelli Silva
+* Granit Xhaka
+* Thomas Partey
+* Emile Smith Rowe
+* Fábio Ferreira Vieira
+* Ainsley Maitland-Niles
+* Nicolas Pépé 
+* Reiss Nelson
+* Albert Sambi Lokonga
+* Jorge Luiz Frello Filho
+* Kevin De Bruyne
+* Mohamed Naser El Sayed Elneny",20,10
+Best cheap defenders from promoted teams,google/gemma-2-2b-it,"Based on the provided context, here are some cheap defenders from promoted teams:
+
+* **Benjamin White (Arsenal):**  He has a good total points and a decent goal and assist record. 
+* **Antonio Rüdiger (Chelsea):**  He has a good total points and a decent goal and assist record. 
+
+Keep in mind that these are just initial suggestions based on the limited data.",10,10
+Who are the top-scoring forwards in 2021-22?,google/gemma-2-2b-it,"Based on the provided context, the top-scoring forwards in 2021-22 are:
+
+1. **Erling Haaland** (Man City) - 544 total points
+2. **Harry Kane** (Spurs) - 526 total points 
+3. **Ollie Watkins** (Aston Villa) - 612 total points
+4. **Ivan Toney** (Brentford) - 364 total points
+5. **Cristiano Ronaldo dos Santos Aveiro** (Man Utd) - 318 total points 
+6. **Callum Wilson** (Newcastle) - 314 total points 
+7. **Harry Kane** (Spurs) - 384 total points 
+8. **Jamie Vardy** (Leicester) - 266 total points 
+9. **Aleksandar Mitrović** (Fulham) - 214 total points 
+10. **Gabriel Fernando de Jesus** (Arsenal) - 250 total points",10,10
